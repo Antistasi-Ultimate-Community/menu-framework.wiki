@@ -8,7 +8,7 @@ I have been using [FFmpeg](https://www.ffmpeg.org/download.html) to convert .mp4
 
 I then made a folder and put the ffmpeg installation in there.
 
-I used a batch file (sue me) with these parameters:
+I used a batch file (fight me if needed) with these parameters:
 
 ```
 bin\ffmpeg -i input.mp4 -q:v 10 output.ogv
